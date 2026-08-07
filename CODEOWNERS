@@ -1,0 +1,13 @@
+# Review routing. Mirrors the `owner` frontmatter field so the owning team reviews
+# every change to its domain. Replace these teams with real GitHub teams that exist.
+
+/okf/platform/          @shipsy/platform-integrations
+/okf/carriers/          @shipsy/carrier-integrations
+/okf/channels/          @shipsy/channel-integrations
+/okf/payments/          @shipsy/payments-integrations
+/okf/kyc/               @shipsy/platform-integrations
+/okf/customer-systems/  @shipsy/solutions-engineering
+/okf/comms/             @shipsy/platform-integrations
+/okf/geo/               @shipsy/routing
+/okf/exim/              @shipsy/exim
+/okf/runbooks/          @shipsy/support-engineering
